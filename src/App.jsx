@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar, PieChart, Pie, Cell } from 'recharts';
-import { User, Home, Building, Kitchen, Bath, Hammer, Calculator, Lock, Eye, EyeOff, LogIn, ArrowLeft, ArrowRight, CheckCircle, AlertTriangle, DollarSign, ClipboardList, Users, Settings, LogOut } from 'lucide-react';
-
+import { User, Home, Building, ChefHat, Shower, Hammer, Calculator, Lock, Eye, EyeOff, LogIn, ArrowLeft, ArrowRight, CheckCircle, AlertTriangle, DollarSign, ClipboardList, Users, Settings, LogOut } from 'lucide-react';
 const App = () => {
   // State management
   const [currentPage, setCurrentPage] = useState('home');
