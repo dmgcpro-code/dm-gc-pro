@@ -327,13 +327,13 @@ const App = () => {
             </div>
             
             <div className="bg-white rounded-lg shadow-md p-6 text-center">
-              <Kitchen className="h-12 w-12 text-blue-600 mx-auto mb-4" />
+              <ChefHat className="h-12 w-12 text-blue-600 mx-auto mb-4" />
               <h3 className="text-xl font-semibold mb-2">Kitchen Remodeling</h3>
               <p className="text-gray-600">Transform your kitchen with modern designs and functionality.</p>
             </div>
             
             <div className="bg-white rounded-lg shadow-md p-6 text-center">
-              <Bath className="h-12 w-12 text-blue-600 mx-auto mb-4" />
+              <Shower className="h-12 w-12 text-blue-600 mx-auto mb-4" />
               <h3 className="text-xl font-semibold mb-2">Bathroom Remodeling</h3>
               <p className="text-gray-600">Create a spa-like retreat with our bathroom renovation services.</p>
             </div>
