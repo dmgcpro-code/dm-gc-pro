@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar, PieChart, Pie, Cell } from 'recharts';
-import { User, Home, Building, ChefHat, Shower, Hammer, Calculator, Lock, Eye, EyeOff, LogIn, ArrowLeft, ArrowRight, CheckCircle, AlertTriangle, DollarSign, ClipboardList, Users, Settings, LogOut } from 'lucide-react';
+import { User, Home, Building, ChefHat, ShowerHead, Hammer, Calculator, Lock, Eye, EyeOff, LogIn, ArrowLeft, ArrowRight, CheckCircle, AlertTriangle, DollarSign, ClipboardList, Users, Settings, LogOut } from 'lucide-react';
 const App = () => {
   // State management
   const [currentPage, setCurrentPage] = useState('home');
@@ -333,7 +333,7 @@ const App = () => {
             </div>
             
             <div className="bg-white rounded-lg shadow-md p-6 text-center">
-              <Shower className="h-12 w-12 text-blue-600 mx-auto mb-4" />
+              <ShowerHead className="h-12 w-12 text-blue-600 mx-auto mb-4" />
               <h3 className="text-xl font-semibold mb-2">Bathroom Remodeling</h3>
               <p className="text-gray-600">Create a spa-like retreat with our bathroom renovation services.</p>
             </div>
